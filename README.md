@@ -26,7 +26,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: ('https://github.com/BOYWIDASTEEZ/four-card-feature-section-fem.git')
-- Live Site URL: ('https://product-preview-card-fem-gamma.vercel.app/')
+- Live Site URL: ('https://four-card-feature-section-git-7a86d8-martins-projects-87846697.vercel.app/)')
 
 ## My process
 
