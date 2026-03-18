@@ -25,7 +25,7 @@ main {
 }
 
 main > h1 {
-  font-size: 28px;
+  font-size: 32px;
   font-family: "Poppins", sans-serif;
   font-weight: 200;
   text-align: center;
@@ -33,7 +33,7 @@ main > h1 {
 }
 
 main > h2 {
-  font-size: 28px;
+  font-size: 32px;
   font-weight: 600;
   text-align: center;
   color: hsl(234, 12%, 34%);
@@ -87,7 +87,7 @@ main > h2 {
   border-radius: 8px;
   padding: 30px;
   padding-bottom: 100px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 13px 13px rgba(171, 206, 232, 0.5);
   position: relative;
 }
 
